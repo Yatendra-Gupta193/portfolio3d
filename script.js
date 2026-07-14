@@ -1,5 +1,5 @@
 
-const canvas = document.getElementById("bg");
+const canvas = document.getElementById("bg"); 
 
 const renderer = new THREE.WebGLRenderer({ canvas, antialias:true, alpha:true });
 renderer.setSize(innerWidth, innerHeight);
