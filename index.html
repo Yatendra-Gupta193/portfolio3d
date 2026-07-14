@@ -1,0 +1,461 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Yatendra Gupta - Portfolio</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<canvas id="bg"></canvas>
+
+<nav>
+<ul>
+<li><a href="#hero">Home</a></li>
+<li><a href="#about">About</a></li>
+<li><a href="#skills">Skills</a></li>
+<li><a href="#projects">Projects</a></li>
+<li><a href="#timeline">Experience</a></li>
+<li><a href="#education">Education</a></li>
+<li><a href="#resume">Resume</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+</nav>
+
+<main>
+
+<!-- HERO -->
+<!-- HERO - FLOATING COSMIC IDENTITY -->
+<!-- HERO - FINAL COSMIC COMMAND PANEL -->
+<!-- HERO - DUAL MODULE COSMIC -->
+<section id="hero">
+<div class="hero-dual">
+
+  <!-- LEFT: TEXT PANEL -->
+  <div class="panel hero-panel">
+
+    <div class="identity-label">IDENTITY SIGNAL</div>
+
+    <h1 class="cosmic-title">
+      <span>Y</span><span>A</span><span>T</span>E<span>N</span><span>D</span><span>R</span><span>A</span>
+      <br>
+      <span>G</span><span>U</span><span>P</span><span>T</span><span>A</span>
+    </h1>
+
+    <p class="hero-role">
+      Tech Enthusiast · Creative Technologist · Problem Solver · Frontend Developer 
+    </p>
+
+    <p class="hero-desc">
+      Passionate about building AI-powered applications and modern web experiences that solve meaningful real-world problems
+    </p>
+
+    <div class="hero-buttons">
+      <a class="btn primary" href="#projects">ENTER SYSTEM</a>
+      <a class="btn ghost" href="#contact">CONTACT</a>
+    </div>
+
+  </div>
+
+  <!-- RIGHT: FLOATING PORTRAIT -->
+  <div class="portrait-module">
+
+    <div class="portrait-orb">
+      <img src="assets/photo.jpg" class="hero-img">
+    </div>
+
+    <div class="orb-label">COMMANDER PROFILE</div>
+
+  </div>
+
+</div>
+</section>
+
+
+<div id="orb"></div>
+<div id="trail-container"></div>
+
+<!-- ABOUT -->
+<section id="about">
+<div class="panel about-panel">
+
+<h2>About Me</h2>
+
+<div class="about-console">
+
+  <p id="about-text"></p>
+
+</section>
+
+<!-- SKILLS -->
+<section id="skills">
+
+  <h2 class="skills-title">SKILLS</h2>
+  <div class="skill-field" id="skillField">
+
+    <!-- SKILL BUTTONS -->
+    <div class="skill-btn">C</div>
+    <div class="skill-btn">Java</div>
+    <div class="skill-btn">JavaScript</div>
+    <div class="skill-btn">DSA</div>
+    <div class="skill-btn">SQL</div>
+
+    <div class="skill-btn">HTML5</div>
+    <div class="skill-btn">CSS3</div>
+    <div class="skill-btn">Tailwind CSS</div>
+
+    <div class="skill-btn">Node.js</div>
+    <div class="skill-btn">React.js</div>
+    <div class="skill-btn">Flask</div>
+    <div class="skill-btn">REST APIs</div>
+
+    <!-- AI / ML -->
+    <div class="skill-btn">Artificial Intelligence</div>
+    <div class="skill-btn">Machine Learning</div>
+    <div class="skill-btn">Generative AI</div>
+    <div class="skill-btn">Prompt Engineering</div>
+    <div class="skill-btn">LangChain</div>
+    <div class="skill-btn">RAG</div>
+    <div class="skill-btn">Google Gemini API</div>
+
+    <div class="skill-btn">Mongo DB</div>
+    <div class="skill-btn">Machine Learning</div>
+    <div class="skill-btn">Computer Vision</div>
+
+    <div class="skill-btn">Git</div>
+    <div class="skill-btn">GitHub</div>
+    <div class="skill-btn">VS Code</div>
+    <div class="skill-btn">Docker</div>
+    <div class="skill-btn">Azure</div>
+
+  </div>
+
+</section>
+<!-- skill end -->
+<!-- PROJECTS -->
+ <section id="projects">
+
+  <h2 class="proj-title">PROJECTS</h2>
+
+  <div class="wheel-wrapper">
+  <div class="wheel">
+<!-- CARD 1 -->
+<div class="card">
+  <h3>RAGDoc Assistant</h3>
+
+  <div class="mini">
+    <p>An AI-powered Retrieval-Augmented Generation (RAG) Document Assistant 
+      that allows users to upload PDF, DOCX, and TXT files 
+      and ask questions in natural language ..</p>
+    <div class="actions">
+      <a href="https://github.com/Yatendra-Gupta193/RAGDoc_Assistant" target="_blank">View Code ↗</a>
+      <button class="view-more" data-modal="modal1" type="button">View More</button>
+    </div>
+  </div>
+</div>
+
+
+<!-- CARD 2 -->
+<div class="card">
+  <h3>Automated Content Localization</h3>
+
+  <div class="mini">
+    <p>AI-powered Automated Content Localization Platform that supports Text Localization, Voice Localization, 
+      and Visual Localization to provide context-aware, multilingual, and culturally adapted content for global audiences.</p>
+    <div class="actions">
+      <a href="https://github.com/Yatendra-Gupta193/Automated_Content_Localization" target="_blank">View Code ↗</a>
+      <button class="view-more" data-modal="modal2" type="button">View More</button>
+    </div>
+  </div>
+</div>
+
+
+<!-- CARD 3 -->
+<div class="card">
+  <h3> RAG ChatBot Help & Support</h3>
+
+  <div class="mini">
+    <p>RAG-based PDF Question Answering Chatbot built with Streamlit, LangChain, FAISS, and Google Gemini. 
+      Upload PDFs and get context-aware answers using Retrieval-Augmented Generation (RAG)...</p>
+    <div class="actions">
+      <a href="https://github.com/Yatendra-Gupta193/RAG_ChatBot" target="_blank">View Code ↗</a>
+      <button class="view-more" data-modal="modal3" type="button">View More</button>
+    </div>
+  </div>
+</div>
+
+
+<!-- CARD 4 -->
+<div class="card">
+  <h3>ML House Prediction</h3>
+
+  <div class="mini">
+    <p>House Price Prediction system using Machine Learning techniques.
+      The objective is to predict house prices based on multiple features after performing data preprocessing, 
+      exploratory data analysis (EDA), and model evaluation.</p>
+    <div class="actions">
+      <a href="https://github.com/Yatendra-Gupta193/ML-House-Prediction" target="_blank">View Code ↗</a>
+      <button class="view-more" data-modal="modal4" type="button">View More</button>
+    </div>
+  </div>
+</div>
+
+
+<!-- CARD 5 -->
+<div class="card">
+  <h3>E-Commerce Sales 
+    Dashboard</h3>
+
+  <div class="mini">
+    <p>An interactive E-Commerce Sales Dashboard built using Power BI to analyze sales 
+      performance, profit, quantity, customer insights, payment modes, and product categories.</p>
+    <div class="actions">
+      <a href="https://github.com/Yatendra-Gupta193/E-Commerce_Sales_Dashboard" target="_blank">View Code ↗</a>
+      <button class="view-more" data-modal="modal5" type="button">View More</button>
+    </div>
+  </div>
+</div>
+
+
+<!-- CARD 6 -->
+<div class="card">
+  <h3>Snake Game</h3>
+
+  <div class="mini">
+    <p>A modern and responsive Snake Game built using HTML, CSS, and JavaScript.</p>
+    <div class="actions">
+      <a href="https://github.com/Yatendra-Gupta193/Snake_Game" target="_blank">View Code ↗</a>
+      <button class="view-more" data-modal="modal6" type="button">View More</button>
+    </div>
+  </div>
+</div>
+
+    <!-- ADD MORE PROJECT CARDS SAME WAY -->
+
+  </div>
+  </div>
+
+  <!-- ===== MODALS ===== -->
+<!-- MODAL 1 -->
+<div class="modal" id="modal1">
+  <div class="modal-content modal-card">
+    <button class="modal-close" type="button">&times;</button>
+    <h2>RAGDoc Assistant</h2>
+
+    <p>
+      An AI-powered Retrieval-Augmented Generation (RAG) Document Assistant that allows users to upload PDF, 
+      DOCX, and TXT files and ask questions in natural language. The application retrieves relevant document 
+      content using semantic search and generates accurate answers with Google Gemini AI while displaying reference sources.
+    </p>
+
+    <p>
+      Features include document indexing, intelligent semantic retrieval, reference source citation, 
+      multi-format document support, and an intuitive responsive interface for efficient knowledge discovery.
+    </p>
+
+    <p><b>Tech Stack:</b>Flask, Python, LangChain, FAISS, Google Gemini, HTML, CSS, JavaScript</p>
+    <p><a href="https://github.com/Yatendra-Gupta193/RAGDoc_Assistant" target="_blank">View Code ↗</a></p>
+  </div>
+</div>
+
+
+
+<!-- MODAL 2 -->
+<div class="modal" id="modal2">
+  <div class="modal-content modal-card">
+    <button class="modal-close" type="button">&times;</button>
+    <h2>Automated Content Localization</h2>
+
+    <p>
+      An AI-powered Content Localization platform that automatically translates, adapts, and localizes Text, Images, 
+      and Voice content for different languages and regions. The system leverages Google Gemini AI, OCR, and 
+      Text-to-Speech technologies to provide context-aware multilingual content.
+    </p>
+
+    <p>
+      Features include OCR-based text extraction, AI-powered translation, multilingual voice generation, 
+      image text localization, and an intuitive interface for seamless content adaptation across global audiences.
+    </p>
+
+    <p><b>Tech Stack:</b>Flask, Python, Google Gemini AI, EasyOCR, gTTS, HTML, CSS, JavaScript</p>
+    <p><a href="https://github.com/Yatendra-Gupta193/Automated_Content_Localization" target="_blank">View Code ↗</a></p>
+  </div>
+</div>
+
+
+
+<!-- MODAL 3 -->
+<div class="modal" id="modal3">
+  <div class="modal-content modal-card">
+    <button class="modal-close" type="button">&times;</button>
+    <h2>RAG ChatBot Help & Support</h2>
+
+    <p>
+      An AI-powered PDF Question Answering Chatbot built using Streamlit, LangChain, Google Gemini, and FAISS.
+      The application allows users to upload PDF documents and ask questions based on the uploaded content.
+    </p>
+
+    <p>
+      Features include semantic document search, PDF text extraction, vector embeddings with FAISS, intelligent question 
+      answering, and an interactive Streamlit interface for efficient document exploration.
+    </p>
+
+    <p><b>Tech Stack:</b>Python, Streamlit, LangChain, FAISS, Google Gemini AI </p>
+    <p><a href="https://github.com/Yatendra-Gupta193/RAG_ChatBot" target="_blank">View Code ↗</a></p>
+  </div>
+</div>
+
+
+
+<!-- MODAL 4 -->
+<div class="modal" id="modal4">
+  <div class="modal-content modal-card">
+    <button class="modal-close" type="button">&times;</button>
+    <h2>ML House Prediction</h2>
+
+    <p>
+      This project focuses on building an end-to-end House Price Prediction system using Machine Learning techniques.
+      The objective is to predict house prices based on multiple features after performing data preprocessing, 
+      exploratory data analysis (EDA), and model evaluation.
+    </p>
+
+    <p>
+      Features include data preprocessing, feature engineering, regression model training, real-time price prediction, 
+      model performance evaluation, and a responsive user interface for seamless property valuation.
+    </p>
+
+    <p><b>Tech Stack:</b>Python, Scikit-learn, Pandas, NumPy, Flask, HTML, CSS, JavaScript</p>
+    <p><a href="https://github.com/Yatendra-Gupta193/ML-House-Prediction" target="_blank">View Code ↗</a></p>
+  </div>
+</div>
+
+
+
+<!-- MODAL 5 -->
+<div class="modal" id="modal5">
+  <div class="modal-content modal-card">
+    <button class="modal-close" type="button">&times;</button>
+    <h2>E-Commerce Sales Dashboard</h2>
+
+    <p>
+      An interactive E-Commerce Sales Dashboard that visualizes sales performance, customer insights, and business trends 
+      using Power BI. The dashboard enables users to analyze revenue, profit, product categories, 
+      and regional performance through dynamic visualizations.
+    </p>
+
+    <p>
+      Features include interactive dashboards, KPI tracking, sales trend analysis, profit insights, customer segmentation, 
+      regional performance reports, and data-driven business decision support.
+    </p>
+
+    <p><b>Tech Stack:</b> Power BI, Excel, DAX, Power Query, Data Visualization</p>
+    <p><a href="https://github.com/Yatendra-Gupta193/E-Commerce_Sales_Dashboard" target="_blank">View Code ↗</a></p>
+  </div>
+</div>
+
+
+
+<!-- MODAL 6 -->
+<div class="modal" id="modal6">
+  <div class="modal-content modal-card">
+    <button class="modal-close" type="button">&times;</button>
+    <h2>Snake Game</h2>
+
+    <p>
+      A classic Snake Game built using HTML, CSS, and JavaScript that offers smooth gameplay with responsive controls 
+      and dynamic score tracking. Players control the snake to collect food, grow longer, and achieve the highest 
+      possible score while avoiding collisions.
+    </p>
+
+    <p><b>Tech Stack:</b> HTML, CSS, JavaScript</p>
+    <p><a href="https://github.com/Yatendra-Gupta193/Snake_Game" target="_blank">View Code ↗</a></p>
+  </div>
+</div>
+
+
+</section>
+
+<section id="timeline">
+  <div class="panel timeline-panel">
+    <h2 class="timeline-title">EXPERIENCE & ACHIEVEMENTS</h2>
+    <div class="strip">
+      <h3>Experience</h3>
+      <div class="scroll-row timeline-experience"></div>
+    </div>
+    <div class="strip">
+      <h3>Achievements</h3>
+      <div class="scroll-row timeline-achievements"></div>
+    </div>
+  </div>
+</section>
+
+<!-- EDUCATION -->
+<section id="education">
+  <h2 class="section-title">Education</h2>
+
+  <div class="education-box">
+    <div class="education-item">10th (2022) - 85%<br>UP Board, SVM Inter College, Hathras</div>
+    <div class="education-item">12th (2024)- 87%<br>UP Board, SVM Inter College, Hathras</div>
+    <div class="education-item">B.Tech (2024-2028) - Computer Science & Engineering (AI & ML)<br>CGPA 7, GLA University , Mathura</div>
+    <div class="education-item">Extras : Open Source • Problem Solving • Continuous Learning • Innovation • Cricket</div>
+  </div>
+</section>
+
+<section id="resume">
+  <h2 class="section-title glow-text">Resume</h2>
+
+  <div class="resume-box">
+    <p class="resume-copy">A polished snapshot of my technical work, creative projects, and experience.</p>
+    <a href="assets/Yatendra_Resume.pdf" download class="resume-btn">
+      Download Resume &rarr;
+    </a>
+  </div>
+</section>
+
+<section id="contact">
+  <h2 class="section-title glow-text">Contact</h2>
+
+  <div class="contact-box">
+    <h3>Connect with me</h3>
+
+    <div class="links">
+      <a href="https://github.com/Yatendra-Gupta193" target="_blank">GitHub</a>
+      <a href="https://www.linkedin.com/in/yatendra-kumar-gupta-b321a3326/" target="_blank">LinkedIn</a>
+      <a href="https://leetcode.com/u/yatendraG/" target="_blank">LeetCode</a>
+
+    <p>If you'd like to collaborate or give feedback, feel free to drop a message.</p>
+
+    <div class="contact-terminal">
+      <textarea placeholder="Write your message..." class="contact-input" id="contact-message"></textarea>
+      <a id="sendBtn" class="contact-btn">Send</a>
+      <a
+        class="contact-btn gmail-btn"
+        href="https://mail.google.com/mail/?view=cm&fs=1&to=guptajikrish12@gmail.com"
+        target="_blank"
+      >
+        Open Gmail &rarr;
+      </a>
+    </div>
+
+    <p class="contact-email">
+      Or email me directly:
+      <a href="mailto:guptajikrish12@gmail.com">
+        guptajikrish12@gmail.com
+      </a>
+    </p>
+  </div>
+</section>
+
+</main>
+
+<script src="https://cdn.jsdelivr.net/npm/three@0.160/build/three.min.js"></script>
+<script src="script.js" defer></script>
+
+</body>
+</html>
