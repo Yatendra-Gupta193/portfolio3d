@@ -500,11 +500,6 @@ h2{
   background:rgba(180,120,255,.25);
   box-shadow:0 0 28px rgba(180,120,255,.6);
 }
-/* ===== project ===== */
-/* ===== SECTION ===== */
-/* =========================
-   PROJECTS SECTION
-========================= */
 /* =========================
    PROJECTS SECTION
 ========================= */
@@ -526,7 +521,7 @@ h2{
   margin-top:100px;
   margin-bottom:100px;
 
-  transform: translate(0px, -160px); /* keep same position */
+  transform: translate(0px, -270px); /* keep same position */
 
   color:#e8dbff;
 
@@ -742,7 +737,7 @@ h2{
   position:fixed;
   inset:0;
 
-  display:none;
+  display:flex;
   align-items:center;
   justify-content:center;
 
